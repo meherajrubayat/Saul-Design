@@ -1,0 +1,24 @@
+.container{
+    max-width: 1248px;
+}
+body{
+background: #222831;
+    font-family: "Poppins", sans-serif;  
+}
+nav .navlink{
+    color:#EEEEEE;
+
+}
+nav ul{
+    gap:48px;
+}
+nav .nav-link{
+     color: #FFFFFF;
+}
+nav .nav-link :hover,
+nav .nav-link :focus{
+color:#EEEEEE ;
+}
+nav .nav-brand{
+    padding: 48px,0;
+}
