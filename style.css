@@ -5,12 +5,28 @@ body{
 background: #222831;
     font-family: "Poppins", sans-serif;  
 }
-nav .navlink{
+/*=============banner start======================*/
+
+nav .nav-link{
     color:#EEEEEE;
+font-size: 18px;
+font-weight: 400;
 
 }
 nav ul{
     gap:48px;
+}
+#banner{
+    padding-top: 163px;
+
+}
+#banner .text-area{
+    position: relative;
+    left: -83px;
+    top: 90px;
+}
+#banner .bannershape{
+    position: absolute;
 }
 nav .nav-link{
      color: #FFFFFF;
@@ -19,6 +35,41 @@ nav .nav-link :hover,
 nav .nav-link :focus{
 color:#EEEEEE ;
 }
-nav .nav-brand{
+.nav-brand{
     padding: 48px,0;
+}
+nav{
+  border-bottom: 1px solid rgba(238,238,238,0.1);  
+}
+#banner h1{
+    font-size: 96px;
+    line-height: 96px;
+    color: #EEEEEE;
+    font-weight: 700; 
+}
+    #banner h1 span{
+        color:#00ADB5 ;
+    }
+    #banner button{
+        margin-top: 48px;
+        font-size: 18px;
+        font-weight: 700;
+        color: #EEEEEE;
+        background: #00ADB5;
+        border: none;
+        padding: 10px 32px;
+        border-radius: 24px;
+        text-shadow: 0 4px 4px black;
+    }
+    #banner .downloadbtn{
+        margin: left 24px;
+        background: rgba(57,62,70, 0.75);
+    }
+/*=============banner end======================*/
+
+/*=============about start======================*/
+#about h2{
+    font-size: 64px;
+    font-weight: 700;
+    color:#EEEEEE
 }
